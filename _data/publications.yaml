@@ -1,7 +1,7 @@
 papers:
   - title: "Value-Guided Adaptive Action Chunking for Reinforcement Learning"
     authors: "Yongjae Shin, Jongeui Park, <b><u>Jongseong Chae</u></b>, Seongmin Kim, Youngchul Sung"
-    venue: "Accepted to ICLR 2027, and NeurIPS 2026 PTA Workshop"
+    venue: "Accepted at ICLR 2027, and NeurIPS 2026 PTA Workshop"
     paper_pdf: "https://arxiv.org/abs/2605.10044"
     selected: y
     
