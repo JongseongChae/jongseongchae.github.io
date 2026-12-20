@@ -1,4 +1,10 @@
 papers:
+  - title: "Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL"
+    authors: "Yongjae Shin, Seongmin Kim, <b><u>Jongseong Chae</u></b>, Jongeui Park, Jeongwoo Park, Youngchul Sung"
+    venue: "In submission"
+    paper_pdf: "https://arxiv.org/abs/2612.28005"
+    selected: y
+    
   - title: "Value-Guided Adaptive Action Chunking for Reinforcement Learning"
     authors: "Yongjae Shin, Jongeui Park, <b><u>Jongseong Chae</u></b>, Seongmin Kim, Youngchul Sung"
     venue: "Accepted at ICLR 2027, and NeurIPS 2026 PTA Workshop"
