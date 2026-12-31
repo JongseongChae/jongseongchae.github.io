@@ -10,6 +10,13 @@ papers:
     venue: "Accepted at ICLR 2027, and NeurIPS 2026 PTA Workshop"
     paper_pdf: "https://arxiv.org/abs/2605.10044"
     selected: y
+
+  - title: "Multi-step Critic Learning with Density Ratio Based Off-Policy Correction and OOD Action Handling for Offline RL"
+    authors: "<b><u>Jongseong Chae</u></b>, Yongjae Shin, Seongmin Kim, Jongeui Park, Woohyeon Byeon, Youngchul Sungg"
+    venue: "Preprint"
+    paper_pdf: "https://arxiv.org/abs/2612.46539"
+    code: "https://github.com/JongseongChae/FQT"
+    selected: y
     
   - title: "Flow Matching with Injected Noise for Offline-to-Online Reinforcement Learning"
     authors: "Yongjae Shin, <b><u>Jongseong Chae</u></b>, Jongeui Park, Youngchul Sung"
